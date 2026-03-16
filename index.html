@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin cá nhân - Huy</title>
+
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3208/3208726.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <div class="profile-card">
+            <button id="theme-toggle" class="theme-btn" aria-label="Chuyển đổi chế độ tối">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <header class="header-section">
+                <img src="image/avatar.jpg" alt="Ảnh đại diện của Huy" class="avatar">
+                <h1>NGUYỄN ANH HUY</h1>
+                <p class="tagline">Sinh viên</p>
+            </header>
+
+            <section class="info-section">
+                <ul>
+                    <li><i class="fas fa-id-badge"></i> <strong>MSSV:</strong> 23670201</li>
+                    <li><i class="fas fa-graduation-cap"></i> <strong>Lớp:</strong> Khoa học Dữ liệu - KHDL19A</li>
+                    <li><i class="fas fa-envelope"></i> <strong>Email:</strong> huy945153@gmail.com</li>
+                </ul>
+            </section>
+
+            <section class="skills-section">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">OpenCV</span>
+                <span class="skill-tag">Data Mining</span>
+                <span class="skill-tag">Interaction Design</span>
+            </section>
+
+            <hr>
+
+            <section class="about-section">
+                <h2>Giới thiệu bản thân</h2>
+                <p>
+                    Xin chào! Mình là Huy. Mình đang là sinh viên năm 3 chuyên ngành Khoa học Dữ liệu tại Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. Mình có niềm đam mê với việc khám phá và phân tích dữ liệu để tìm ra những thông tin giá trị ẩn chứa bên trong. Mình
+                    đã có kinh nghiệm làm việc với các công cụ như Python, SQL và các thư viện phân tích dữ liệu như Pandas, NumPy, Matplotlib và Seaborn.
+
+                    <br>Ngoài việc code và giải quyết các bài toán phân tích dữ liệu, mình cũng rất thích tìm hiểu về thiết kế tương tác (Interaction Design) để tạo ra các sản phẩm công nghệ thân thiện với người dùng.
+                    <br>Mình đang tham gia vào một số dự án cá nhân và nhóm liên quan đến phân tích dữ liệu, học máy và thiết kế tương tác. Mình luôn sẵn sàng học hỏi và chia sẻ kiến thức với cộng đồng, và mình hy vọng sẽ có cơ hội làm việc trong lĩnh
+                    vực này sau khi tốt nghiệp.
+                </p>
+            </section>
+
+            <section class="social-section">
+                <a href="https://github.com/AnhHuy2910" target="_blank" class="social-btn github" aria-label="Truy cập GitHub">
+                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/anh-huy-08a8933b7/" target="_blank" class="social-btn linkedin" aria-label="Truy cập LinkedIn">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+                </a>
+
+                <a href="https://facebook.com/anh.huy.96734" target="_blank" class="social-btn facebook" aria-label="Truy cập Facebook">
+                    <i class="fab fa-facebook" aria-hidden="true"></i> Facebook
+                </a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Code & Design by Huy</p>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const icon = themeToggle.querySelector('i');
+
+        // Lắng nghe sự kiện click vào nút
+        themeToggle.addEventListener('click', () => {
+            // Bật/tắt class 'dark-theme' cho toàn bộ trang
+            document.body.classList.toggle('dark-theme');
+
+            // Kiểm tra xem trang đang ở chế độ nào để đổi icon tương ứng
+            if (document.body.classList.contains('dark-theme')) {
+                icon.className = 'fas fa-sun'; // Đổi thành icon mặt trời
+                icon.style.color = '#f1c40f'; // Chuyển icon sang màu vàng
+            } else {
+                icon.className = 'fas fa-moon'; // Trả về icon mặt trăng
+                icon.style.color = 'var(--text-color)'; // Trả về màu chữ mặc định
+            }
+        });
+    </script>
+</body>
+
+</html>
