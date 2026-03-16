@@ -1,31 +1,42 @@
 /* --- BIẾN MÀU SẮC (CSS VARIABLES) --- */
+
 :root {
-    --primary-color: #42b065; /* Xanh đen (chủ đạo) */
-    --accent-color: #e74c3c;  /* Đỏ cam (điểm nhấn) */
+    --primary-color: #42b065;
+    /* Xanh đen (chủ đạo) */
+    --accent-color: #e74c3c;
+    /* Đỏ cam (điểm nhấn) */
     --text-color: #333333;
     --text-muted: #666666;
     --bg-card: #ffffff;
 }
 
+
 /* --- RESET & TYPOGRAPHY --- */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', sans-serif; /* Áp dụng phông Google Fonts */
+    font-family: 'Inter', sans-serif;
+    /* Áp dụng phông Google Fonts */
 }
 
+
 /* --- TÙY CHỈNH MÀU BÔI ĐEN VĂN BẢN --- */
+
 ::selection {
     background-color: var(--primary-color);
     color: #ffffff;
 }
+
 ::-moz-selection {
     background-color: var(--primary-color);
     color: #ffffff;
 }
 
+
 /* --- BỐ CỤC CHÍNH & NỀN GRADIENT --- */
+
 body {
     background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
     color: var(--text-color);
@@ -34,10 +45,13 @@ body {
     align-items: center;
     min-height: 100vh;
     padding: 20px;
-    position: relative; /* Chuẩn bị cho Footer */
+    position: relative;
+    /* Chuẩn bị cho Footer */
 }
 
+
 /* Khung chứa Card */
+
 .profile-card {
     background-color: var(--bg-card);
     width: 100%;
@@ -48,23 +62,29 @@ body {
     text-align: center;
 }
 
-.profile-card:hover{
+.profile-card:hover {
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
     transform: translateY(-5px);
 }
+
+
 /* --- PHẦN ĐẦU (HEADER) & ẢNH ĐẠI DIỆN --- */
+
 .header-section .avatar {
     width: 170px;
     height: 170px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid var(--primary-color); /* Dùng biến màu */
+    border: 4px solid var(--primary-color);
+    /* Dùng biến màu */
     margin-bottom: 15px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hiệu ứng mượt */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Hiệu ứng mượt */
 }
 
 .header-section .avatar:hover {
-    transform: scale(1.08); /* Phóng to 8% khi rê chuột */
+    transform: scale(1.08);
+    /* Phóng to 8% khi rê chuột */
     box-shadow: 0 8px 20px rgba(44, 62, 80, 0.3);
 }
 
@@ -80,7 +100,9 @@ body {
     margin-bottom: 25px;
 }
 
+
 /* --- PHẦN THÔNG TIN --- */
+
 .info-section ul {
     list-style: none;
     text-align: left;
@@ -93,12 +115,15 @@ body {
 }
 
 .info-section i {
-    color: var(--primary-color); /* Dùng biến màu */
+    color: var(--primary-color);
+    /* Dùng biến màu */
     width: 25px;
-    text-align: center;
+    text-align: left;
 }
 
+
 /* --- PHẦN KỸ NĂNG (SKILLS) --- */
+
 .skills-section {
     display: flex;
     flex-wrap: wrap;
@@ -125,7 +150,9 @@ body {
     border-color: var(--primary-color);
 }
 
+
 /* Đường kẻ ngang */
+
 hr {
     border: none;
     height: 1px;
@@ -133,7 +160,9 @@ hr {
     margin: 20px 0;
 }
 
+
 /* --- PHẦN GIỚI THIỆU --- */
+
 .about-section h2 {
     font-size: 20px;
     margin-bottom: 15px;
@@ -145,9 +174,21 @@ hr {
     color: var(--text-muted);
     text-align: justify;
     margin-bottom: 30px;
+    text-align: left;
 }
 
+.about-section {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-muted);
+    text-align: justify;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+
 /* --- PHẦN MẠNG XÃ HỘI --- */
+
 .social-section {
     display: flex;
     justify-content: center;
@@ -173,7 +214,8 @@ hr {
 
 .social-btn.github:hover {
     background-color: #000;
-    transform: translateY(-2px); /* Nhấc lên nhẹ khi hover */
+    transform: translateY(-2px);
+    /* Nhấc lên nhẹ khi hover */
 }
 
 .social-btn.linkedin {
@@ -185,17 +227,24 @@ hr {
     transform: translateY(-2px);
 }
 
+
 /* --- NÚT FACEBOOK --- */
+
 .social-btn.facebook {
-    background-color: #1877F2; /* Màu xanh dương chuẩn của Facebook */
+    background-color: #1877F2;
+    /* Màu xanh dương chuẩn của Facebook */
 }
 
 .social-btn.facebook:hover {
-    background-color: #145dbf; /* Màu xanh đậm hơn khi rê chuột */
-    transform: translateY(-2px); /* Hiệu ứng nhấc lên giống các nút khác */
+    background-color: #145dbf;
+    /* Màu xanh đậm hơn khi rê chuột */
+    transform: translateY(-2px);
+    /* Hiệu ứng nhấc lên giống các nút khác */
 }
 
+
 /* --- CHÂN TRANG (FOOTER) --- */
+
 .site-footer {
     position: absolute;
     bottom: 10px;
@@ -206,8 +255,12 @@ hr {
     letter-spacing: 0.5px;
 }
 
+
 /* --- NÚT CHUYỂN ĐỔI CHẾ ĐỘ TỐI --- */
+
+
 /* --- NÚT BẤM DARK MODE --- */
+
 .theme-btn {
     position: absolute;
     top: 20px;
@@ -220,29 +273,36 @@ hr {
     transition: transform 0.3s ease, color 0.3s ease;
 }
 
+
 /* Hiệu ứng phóng to nhẹ khi rê chuột vào nút */
+
 .theme-btn:hover {
     transform: scale(1.1);
     color: var(--primary-color);
 }
 
+
 /* Đảm bảo nút bấm neo đúng vào góc của thẻ Card */
+
 .profile-card {
-    position: relative; 
+    position: relative;
 }
 
+
 /* --- QUY TẮC MÀU SẮC KHI BẬT DARK MODE --- */
+
 body.dark-theme {
     /* Đổi nền gradient sang dải màu tối */
     background: linear-gradient(135deg, #121212 0%, #2b2b2b 100%);
-    
     /* Ghi đè các biến màu sắc gốc */
     --bg-card: #1e1e1e;
     --text-color: #f1f3f5;
     --text-muted: #a0aab2;
 }
 
+
 /* Tinh chỉnh màu cho các thẻ phụ để không bị chói */
+
 body.dark-theme .skill-tag {
     background-color: #2d3748;
     color: #e2e8f0;
@@ -253,7 +313,9 @@ body.dark-theme hr {
     background-color: #333333;
 }
 
+
 /* Tùy chỉnh nhẹ màu viền ảnh đại diện cho hợp nền tối */
+
 body.dark-theme .header-section .avatar {
     border-color: #3b5998;
 }

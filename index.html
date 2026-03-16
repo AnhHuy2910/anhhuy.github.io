@@ -14,64 +14,92 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <main class="container">
         <div class="profile-card">
+            <h1><strong>TRANG CÁ NHÂN SINH VIÊN</strong></h1>
             <button id="theme-toggle" class="theme-btn" aria-label="Chuyển đổi chế độ tối">
                 <i class="fas fa-moon"></i>
             </button>
-
-            <header class="header-section">
-                <img src="image/avatar.jpg" alt="Ảnh đại diện của Huy" class="avatar">
-                <h1>NGUYỄN ANH HUY</h1>
-                <p class="tagline">Sinh viên</p>
-            </header>
-
+            <div id="full-name">
+                <header class="header-section">
+                    <div id="avatar">
+                        <img src="images/avatar.jpg" alt="Ảnh đại diện của Huy" class="avatar">
+                    </div>
+                    <h1>NGUYỄN ANH HUY</h1>
+                    <p class="tagline">Sinh viên</p>
+                </header>
+            </div>
             <section class="info-section">
-                <ul>
-                    <li><i class="fas fa-id-badge"></i> <strong>MSSV:</strong> 23670201</li>
-                    <li><i class="fas fa-graduation-cap"></i> <strong>Lớp:</strong> Khoa học Dữ liệu - KHDL19A</li>
-                    <li><i class="fas fa-envelope"></i> <strong>Email:</strong> huy945153@gmail.com</li>
-                </ul>
-            </section>
 
-            <section class="skills-section">
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">OpenCV</span>
-                <span class="skill-tag">Data Mining</span>
-                <span class="skill-tag">Interaction Design</span>
-            </section>
+                <div id="student-id" style="display: none;">
+                    <strong>MSSV:</strong> 23670201
+                </div>
+                <strong>Lớp:</strong> Khoa học Dữ liệu - KHDL19A
+                <div id="email">
+                    <strong>Email:</strong> <a href="mailto:huy945153@gmail.com">huy945153@gmail.com</a>
+                </div>
 
-            <hr>
 
-            <section class="about-section">
-                <h2>Giới thiệu bản thân</h2>
-                <p>
-                    Xin chào! Mình là Huy. Mình đang là sinh viên năm 3 chuyên ngành Khoa học Dữ liệu tại Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. Mình có niềm đam mê với việc khám phá và phân tích dữ liệu để tìm ra những thông tin giá trị ẩn chứa bên trong. Mình
-                    đã có kinh nghiệm làm việc với các công cụ như Python, SQL và các thư viện phân tích dữ liệu như Pandas, NumPy, Matplotlib và Seaborn.
+                <section class="about-section">
+                    <p>
+                        <div id="github-link">
+                            <strong>GitHub:</strong>
+                            <a href="https://github.com/AnhHuy2910" target="_blank">https://github.com/AnhHuy2910</a>
+                        </div>
 
-                    <br>Ngoài việc code và giải quyết các bài toán phân tích dữ liệu, mình cũng rất thích tìm hiểu về thiết kế tương tác (Interaction Design) để tạo ra các sản phẩm công nghệ thân thiện với người dùng.
-                    <br>Mình đang tham gia vào một số dự án cá nhân và nhóm liên quan đến phân tích dữ liệu, học máy và thiết kế tương tác. Mình luôn sẵn sàng học hỏi và chia sẻ kiến thức với cộng đồng, và mình hy vọng sẽ có cơ hội làm việc trong lĩnh
-                    vực này sau khi tốt nghiệp.
-                </p>
-            </section>
 
-            <section class="social-section">
-                <a href="https://github.com/AnhHuy2910" target="_blank" class="social-btn github" aria-label="Truy cập GitHub">
-                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/anh-huy-08a8933b7/" target="_blank" class="social-btn linkedin" aria-label="Truy cập LinkedIn">
-                    <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
-                </a>
+                        <div id="linkedin-link">
+                            <strong>LinkedIn:</strong>
+                            <a href="https://www.linkedin.com/in/anh-huy-08a8933b7/" target="_blank">https://www.linkedin.com/in/anh-huy-08a8933b7/</a>
 
-                <a href="https://facebook.com/anh.huy.96734" target="_blank" class="social-btn facebook" aria-label="Truy cập Facebook">
-                    <i class="fab fa-facebook" aria-hidden="true"></i> Facebook
-                </a>
-            </section>
+                        </div>
+                    </p>
+                </section>
+
+
+                <section class="about-section">
+                    <div id="hobbies">
+                        <ul><strong>Sở thích</strong></ul>
+                        <section class="info-section">
+                            <ul>
+                                <li>- Xem phim</li>
+                                <li>- Nghe nhạc</li>
+                                <li>- Nấu ăn</li>
+                            </ul>
+                    </div>
+                    </section>
+                    <hr>
+
+                    <section class="about-section">
+                        <h2>Giới thiệu bản thân</h2>
+                        <p>
+                            Xin chào! Mình là Huy. Mình đang là sinh viên năm 3 chuyên ngành Khoa học Dữ liệu tại Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. Mình có niềm đam mê với việc khám phá và phân tích dữ liệu để tìm ra những thông tin giá trị ẩn chứa bên trong. Mình
+                            đã có kinh nghiệm làm việc với các công cụ như Python, SQL và các thư viện phân tích dữ liệu như Pandas, NumPy, Matplotlib và Seaborn.
+
+                            <br>
+
+                            <br>Mình đang tham gia vào một số dự án cá nhân và nhóm liên quan đến phân tích dữ liệu, học máy và thiết kế tương tác. Mình luôn sẵn sàng học hỏi và chia sẻ kiến thức với cộng đồng, và mình hy vọng sẽ có cơ hội làm việc trong
+                            lĩnh vực này sau khi tốt nghiệp.
+                        </p>
+                    </section>
+
+                    <section class="social-section">
+                        <a href="https://github.com/AnhHuy2910" target="_blank" class="social-btn github" aria-label="Truy cập GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/anh-huy-08a8933b7/" target="_blank" class="social-btn linkedin" aria-label="Truy cập LinkedIn">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+
+                        <a href="https://facebook.com/anh.huy.96734" target="_blank" class="social-btn facebook" aria-label="Truy cập Facebook">
+                            <i class="fab fa-facebook" aria-hidden="true"></i> Facebook
+                        </a>
+                    </section>
 
         </div>
     </main>
